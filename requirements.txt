@@ -1,0 +1,8 @@
+torch>=2.2
+tiktoken>=0.5
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.7
+tqdm>=4.66
+requests>=2.31
+tensorflow>=2.15
